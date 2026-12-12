@@ -14,9 +14,13 @@
   },
   "devDependencies": {
     "markdownlint": "^0.40.0",
-    "textlint": "^14.8.4",
+    "textlint": "^16.1.4",
     "textlint-rule-no-todo": "^2.0.1",
     "textlint-rule-preset-ja-spacing": "^2.3.0",
     "textlint-rule-preset-ja-technical-writing": "^10.0.1"
+  },
+  "overrides": {
+    "glob": "^14.0.9",
+    "katex": "^0.19.1"
   }
 }
