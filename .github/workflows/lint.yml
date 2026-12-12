@@ -17,7 +17,7 @@ jobs:
       action: ${{ steps.filter.outputs.action }}
       markdown: ${{ steps.filter.outputs.markdown }}
     steps:
-      - uses: dorny/paths-filter@v3
+      - uses: dorny/paths-filter@v4
         id: filter
         with:
           filters: |
@@ -42,7 +42,7 @@ jobs:
           textlint_flags: "articles/"
           reporter: github-pr-review
           level: warning
-          fail_on_error: true
+          fail_level: error
 
   markdown:
     needs: paths
@@ -55,7 +55,7 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           reporter: github-pr-review
-          fail_on_error: true
+          fail_level: any
 
   action:
     needs: paths
@@ -67,4 +67,4 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           reporter: github-pr-review
-          fail_on_error: true
+          fail_level: any
