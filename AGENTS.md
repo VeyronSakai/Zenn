@@ -54,6 +54,16 @@ images/
 5. `npx zenn preview` でプレビュー確認
 6. `published: true` に変更して PR をマージで公開
 
+## 推敲
+
+日本語の文を書いたとき、または書き換えたときは、必ず yomiyasu スキルで推敲してからファイルや GitHub に残します。
+
+- 対象は `drafts/<slug>/` の `outline.md`、`draft.md`、`review.md`、`articles/<slug>.md`、コミットのメッセージ、PR の本文とコメント
+- 記事とドラフトは種類に `article` を指定する
+- 推敲の報告の欄は付けず、書く場所の形のまま残す
+- 検査のために作った一時ファイルは検査のあとで消す
+- 推敲のあとで textlint と markdownlint を実行し、エラーが出ないことを確かめる
+
 ## 参考
 
 - [docs/zenn-style-guide.md](docs/zenn-style-guide.md): 文体・フォーマット規約
